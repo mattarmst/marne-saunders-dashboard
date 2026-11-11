@@ -1,13 +1,14 @@
-# Marne Saunders learning dashboard
+# Marne Saunders Water Allocation Explorer
 
-Public learning edition **SP3.22-P2**, derived from unchanged SP3.22.
+Public review edition **11 November 2026**, build `39285a3348ed`.
 
-Home/About and all seven learning activities are retained. Browser calculations are illustrative, not calibrated forecasts.
+[Open the dashboard](https://mattarmst.github.io/marne-saunders-dashboard/reviews/2026-11-11-39285a33/partner.html#home).
+This fixed edition address preserves the baseline for partner comments.
 
-Rainfall, flow, dam-survey and related prepared inventory extracts are **not final**. Information Pack dam counts and water-use summaries are **preliminary**. Retain original reporting dates, units, source grades, gaps and sampling limitations. Display permission does not establish scientific review, model calibration or agency endorsement.
+All seven learning activities are included. The numerical inputs and calculations are retained from the updated dashboard with project-owner approval. They remain illustrative, not calibrated forecasts or an assessment of individual entitlements. Prepared rainfall, flow and dam-survey extracts are not final; Information Pack summaries are preliminary. Reporting dates, units, gaps and limitations remain part of the evidence.
 
-Unpublished agency draft material and the unresolved reproduced geometry reference image are excluded. Public reports are linked, not bundled. The prepared JSON downloads carry the same status as the plots.
+Private source documents, internal synthesis, source paths and the held reproduced geometry image are excluded. Public reports are linked, not bundled. This repository contains only the built website; development source, raw archives, feedback, Coordinator files and verification records stay private. Public display does not establish scientific review, model calibration or agency endorsement.
 
-This repository contains built website files only, not the development master. No raw archives, internal PDFs or QA records should be uploaded. The four JSON files under `evidence/` are the specifically authorised prepared extracts, not new raw-data releases.
+Turn on **Review mode** to leave comments. Each browser keeps its own review. Return to the same edition address and browser to resume. **Finish the review** downloads selected feedback as a ZIP for deliberate sharing; it does not automatically send comments anywhere.
 
-Use the existing GitHub Pages publishing settings. The directory structure must be kept intact. Project illustrations are retained with project-owner approval; no blanket licence is granted for third-party material.
+The partner plugin is Review Studio **0.22.1**. Its [software notices](reviews/2026-11-11-39285a33/REVIEW-STUDIO-NOTICES.txt) accompany this edition. Project illustrations retain their existing credits and permissions; no blanket licence is granted for third-party material.
